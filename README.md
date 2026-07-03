@@ -1,8 +1,8 @@
-<h1>FINNY</h1>
+<h1>Finny</h1>
 
 - Zak
 - UK
-- Learning FiveM Developer
+- FiveM Developer
 
 ## Skills
 
