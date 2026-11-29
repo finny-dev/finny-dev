@@ -18,7 +18,6 @@
 
 [![Discord Presence](https://lanyard.cnrad.dev/api/803020625379196949)](https://discord.com/users/803020625379196949)
 <p><img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=finny-dev&theme=transparent" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=finny-dev&hide_border=true&card_width=338&theme=transparent" />
 <img src="https://komarev.com/ghpvc/?username=finny-dedv&color=lightgray" alt="fax" width="" height="">
 
 <p align="center">
