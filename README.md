@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Finny 👋
+# Hello, I'm Finny 👋
 
 **FiveM Developer from the UK 🇬🇧**
 
@@ -32,6 +32,6 @@ I'm Zak, and I build scripts and systems for FiveM roleplay servers.
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=finny-dev&theme=transparent" alt="GitHub stats" />
 
-<img src="https://komarev.com/ghpvc/?username=finny-dev&color=5865F2&style=flat-square&label=Profile+views" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=finny-dev" alt="Profile views" />
 
 </div>
